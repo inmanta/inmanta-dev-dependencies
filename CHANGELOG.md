@@ -1,3 +1,6 @@
+# v 2.225.0 (2026-12-11)
+Changes in this release:
+
 # v 2.224.0 (2026-12-04)
 Changes in this release:
 
